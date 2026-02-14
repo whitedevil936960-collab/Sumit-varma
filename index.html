@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Demo eCommerce Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f6fa;
+}
+
+header{
+background:linear-gradient(90deg,#667eea,#764ba2);
+color:white;
+padding:25px;
+text-align:center;
+font-size:28px;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:40px;
+background:white;
+}
+
+.hero button{
+background:#764ba2;
+color:white;
+border:none;
+padding:12px 20px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+padding:15px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+color:#27ae60;
+font-size:18px;
+font-weight:bold;
+margin:8px 0;
+}
+
+.btn{
+background:#667eea;
+color:white;
+padding:10px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+width:100%;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Demo Online Store
+</header>
+
+<div class="hero">
+<h2>Best Products — Best Price</h2>
+<p>Fast Delivery | Secure Payment | COD Available</p>
+<button>Shop Now</button>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Product One</h3>
+<div class="price">₹499</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Product Two</h3>
+<div class="price">₹799</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Product Three</h3>
+<div class="price">₹999</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Product Four</h3>
+<div class="price">₹599</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+</div>
+
+<footer>
+WhatsApp Order: 9XXXXXXXXX | Demo Store
+</footer>
+
+</body>
+</html>
